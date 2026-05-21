@@ -1,0 +1,6 @@
+# Acessar secret no WorkFlow:
+username: ${{ secrets.DOCKER_USERNAME }}
+password: ${{ secrets.DOCKER_PASSWORD }}
+
+# Mascarar no logs:
+echo "DB_PASSWORD=***MASKED***"
